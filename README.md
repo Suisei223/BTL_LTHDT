@@ -1,2 +1,2 @@
-# TH_LTHDT
+# BTL_LTHDT
 thực hành Java
